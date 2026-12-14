@@ -1,0 +1,151 @@
+@font-face {
+    font-family: LevelUp;
+    src: url(./assets/fonts/LevelUp.otf);
+  }
+
+
+body {
+    font-family: 'LevelUp';
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    transition: background-color 0.5s ease;
+}
+
+.settings-container {
+    background-color: lightgray;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding: 20px;
+    width: 300px;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+}
+
+.setting-option {
+    margin-bottom: 20px;
+}
+
+.setting-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #4caf50;
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px #4caf50;
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+.theme-switch .slider:before {
+    content: "🌞";
+    text-align: center;
+    line-height: 26px;
+}
+
+.theme-switch input:checked + .slider:before {
+    content: "🌜";
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    float: right;
+}
+
+.volume-slider {
+    display: none; 
+}
+
+.setting-option select {
+    width: 100%; /* Rendi la dropdown list larga quanto il suo contenitore */
+    padding: 8px; /* Aggiungi un po' di spazio intorno alle opzioni */
+    font-size: 16px; /* Imposta la dimensione del testo */
+    border: 1px solid #ccc; /* Aggiungi un bordo leggero */
+    border-radius: 5px; /* Angoli arrotondati */
+    background-color: #f8f8f8; /* Colore di sfondo */
+    appearance: none; /* Rimuovi lo stile predefinito */
+}
+
+/* Stile per il testo del label */
+.setting-label {
+    margin-bottom: 6px; /* Aggiungi spazio sotto il label */
+    display: block; /* Mostra il label come blocco per un migliore layout */
+}
+
+/* Stile per il contenitore dell'opzione */
+.setting-option {
+    margin-bottom: 20px; /* Aggiungi spazio tra le opzioni */
+}
+
+/* Stile per gli elementi della dropdown list quando selezionati */
+.setting-option select:focus {
+    outline: none; /* Rimuovi il bordo quando la dropdown list è in focus */
+    border-color: #6c63ff; /* Cambia il colore del bordo quando la dropdown list è in focus */
+    box-shadow: 0 0 5px rgba(108, 99, 255, 0.5); /* Aggiungi un'ombra quando la dropdown list è in focus */
+}
+
+/* Stili per il tema scuro */
+.dark-theme {
+    background-color: #1a1a1a; /* Colore di sfondo scuro */
+    color: #ffffff; /* Testo bianco */
+}
+
+/* Modifica dei colori degli elementi specifici quando si utilizza il tema scuro */
+.dark-theme #menu {
+    background-color: #333333; /* Colore di sfondo scuro per il menu */
+}
+
+.dark-theme #menu button {
+    color: #ffffff; /* Testo bianco per i pulsanti nel menu */
+}

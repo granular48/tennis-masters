@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="impostazioni.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <title data-translate="Impostazioni">Impostazioni</title>
+</head>
+<body>
+    <div class="settings-container">
+        <h2 data-translate="Impostazioni">Impostazioni</h2>
+
+        <div class="setting-option">
+            <label class="setting-label" for="audio" data-translate="Audio">Audio</label>
+            <span class="material-icons" onclick="toggleAudio()" id="audio">volume_off</span>
+            <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="0">
+        </div>
+
+        <div class="setting-option">
+            <label class="setting-label" for="audioEffects" data-translate="Effetti Sonori">Effetti Sonori</label>
+            <span class="material-icons" onclick="toggleSoundEffects()" id="audioEffects">volume_off</span>
+            <input type="range" id="effectsSlider" class="volume-slider" min="0" max="100" value="0">
+        </div>
+
+        <div class="setting-option theme-switch">
+            <label class="setting-label" data-translate="Tema">Tema</label>
+            <label class="switch">
+                <input type="checkbox" id="themeToggle" onchange="cambiaTema()">
+                <span class="slider round"></span>
+            </label>
+        </div>
+
+        <div class="setting-option">
+            <label class="setting-label" data-translate="Seleziona Lingua">Seleziona Lingua</label>
+            <select id="languageSelect" onchange="changeLanguage()">
+                <option value="italiano" data-translate="Italiano">Italiano</option>
+                <option value="inglese" data-translate="Inglese">Inglese</option>
+                <option value="tedesco" data-translate="Tedesco">Tedesco</option>
+                <option value="francese" data-translate="Francese">Francese</option>
+            </select>
+        </div>
+        
+        <a href="home.html" data-translate="Home" id="homebtn"> Home </a>
+    </div>
+    <script src="impostazioni.js"></script>
+</body>
+</html>

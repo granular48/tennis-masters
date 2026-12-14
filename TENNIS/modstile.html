@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="modstile.css">
+<title data-translate="Modifica lo stile">Modifica lo stile</title>
+<style>
+    
+</style>
+</head>
+<body>
+    
+    <div class="carousel">
+        <input type="text" id="player1" placeholder="Player1" maxlength="8">
+        <div class="slides">
+            <div class="slide" style="background-image: url('assets/skins/Default/playerup_gif.gif'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide" style="background-image: url('assets/skins/Federer/playerup_gif.gif'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide" style="background-image: url('assets/skins/Medvedev/playerup_gif.gif'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide" style="background-image: url('assets/skins/Sinner/playerup_gif.gif'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+        </div>
+        <button class="carousel-btn prev" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <div class="carousel">
+        <input type="text" id="player2" placeholder="Player2" maxlength="8">
+        <div class="slides2">
+            <div class="slide2" style="background-image: url('assets/skins/Default/playerdown_gif.gif'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide2" style="background-image: url('assets/skins/Federer/playerdown_gif.gif'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide2" style="background-image: url('assets/skins/Medvedev/playerdown_gif.gif'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide2" style="background-image: url('assets/skins/Sinner/playerdown_gif.gif'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+        </div>
+        <button class="carousel-btn prev" onclick="prevSlide2()"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next" onclick="nextSlide2()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    
+    <div class="carousel">
+        <h1 style="margin-left: 10px;">Field</h1>
+        <div class="slides3">
+            <div class="slide3" style="background-image: url('assets/fields/tennisfield1.png'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide3" style="background-image: url('assets/fields/tennisfield2.png'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide3" style="background-image: url('assets/fields/tennisfield3.png'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide3" style="background-image: url('assets/fields/tennisfield4.png'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide3" style="background-image: url('assets/fields/tennisfield5.png'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+            <div class="slide3" style="background-image: url('assets/fields/tennisfield6.png'); background-repeat: no-repeat; background-size: contain; background-position: center center;"></div>
+        </div>
+        <button class="carousel-btn prev" onclick="prevSlide3()"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next" onclick="nextSlide3()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    
+<button class="confirm-btn" onclick="confirmSelection()" data-translate="Conferma selezione">Conferma selezione</button>
+<script src="modstile.js" type="module"></script>
+</body>
+</html>

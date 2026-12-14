@@ -1,0 +1,147 @@
+@font-face {
+  font-family: LevelUp;
+  src: url(./assets/fonts/LevelUp.otf);
+}
+
+body {
+font-family: 'LevelUp';
+margin: 0;
+padding: 0;
+display: flex;
+align-items: center;
+justify-content: center;
+height: 100vh;
+width: 100%;
+overflow: hidden;
+}
+
+.box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+  }
+
+#myVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    margin-bottom: 37.5px;
+}
+
+#video{
+    z-index: -2;
+    width: 2500px;
+}
+
+button{
+    position: absolute;
+    z-index: 2;
+    background-size: cover;
+    outline: none;
+    border: none;
+    display: inline-block;
+}
+button:hover{
+    box-shadow: 0 0 25px rgba(33,33,33,.5);
+    transition: .3s; 
+}
+
+#btnoptions{
+    margin-top: 83vh;
+    margin-right: 87vw;
+    background: url(home/buttons/options.png);
+    width: 180px;
+    height: 100px;
+    background-position: -17px;
+    border-radius: 200px;
+    background-size: 119%;
+    transition: .3s;
+}
+
+#btnskins{
+    margin-top: 83vh;
+    margin-right: -87vw;
+    background: url(home/buttons/skins.png);
+    width: 180px;
+    height: 100px;
+    background-position: -17px;
+    border-radius: 200px;
+    background-size: 119%;
+    transition: .3s;
+}
+
+#btnplay{
+    width: 170px;
+    height: 100px;
+    border: none;
+    background-position: -12px;
+    border-radius: 200px;
+    transition: .3s;
+    transform: scale(220%);
+    background-color: transparent;
+    box-shadow: none;
+    z-index: 3;
+}
+
+#imgplay{
+    position: absolute;
+    width: 28vw;
+    margin: 100px auto;
+    z-index: 2;
+}
+
+.title
+{
+    text-transform: uppercase;
+    background-image: linear-gradient(
+        -225deg,
+        #231557 0%,
+        #44107a 16%,
+        #ff1361 32%,
+        #fff600 48%,
+        #ff1361 64%,
+        #44107a 80%,
+        #231557 100%
+    );
+    font-family: LevelUp;
+    position: absolute;
+    z-index: 1;
+    top: 8vh;
+    margin: 0;
+    background-size: auto auto;
+    background-clip: border-box;
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: textclip 2s linear infinite;
+    font-size: 8vw;
+    user-select: none;
+}
+
+.title-shadow
+{
+    user-select: none;
+    text-transform: uppercase;
+    color: black;
+    font-family: LevelUp;
+    position: absolute;
+    z-index: 0;
+    top: 9vh;
+    margin: 0;
+    left: 8.46vw;
+    font-size: 8vw; 
+}
+
+@keyframes textclip {
+  to {
+    background-position: 200% center;
+  }
+}
+  

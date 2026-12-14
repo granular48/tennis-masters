@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <video autoplay muted loop id="myVideo">
+        <source src="home/videobackground.mov" type="video/mp4">
+      </video>
+      <video autoplay muted loop id="video">
+        <source src="videosfondo.mov" type="video/mp4">
+      </video>
+      <div class="box" id="box"></div>
+      <h1 class="title">TENNIS MASTERS</h1>
+      <h1 class="title-shadow">TENNIS MASTERS</h1>
+
+      <button id="btnplay"></button>
+      <img src="home/buttons/play.png" alt="" id="imgplay">
+
+      <button id="btnoptions" onclick="apriPaginaImpostazioni()"></button>
+      
+      <button id="btnskins" onclick="apriPaginaStili()"></button>
+
+      <script src="home.js"></script>
+</body>
+</html>
